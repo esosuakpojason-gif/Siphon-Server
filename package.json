@@ -1,0 +1,12 @@
+{
+  "name": "siphon-server",
+  "version": "1.0.0",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "uuid": "^13.0.0",
+    "ws": "^8.17.0"
+  }
+}

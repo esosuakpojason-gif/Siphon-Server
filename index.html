@@ -1,0 +1,33 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <title>Siphon Online Arena</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- START MENU -->
+    <div id="menu">
+        <h1>S I P H O N<br>ROBOT ARENA</h1>
+        <button onclick="startGame()">ENTER ARENA</button>
+    </div>
+
+    <!-- GAME AREA -->
+    <div id="gameArea" class="hidden">
+        <div id="camera">
+            <img id="arena" src="battle_dome.png">
+
+            <!-- LOCAL PLAYER -->
+            <img id="player" src="player_drone.png" class="playerShip">
+        </div>
+
+        <!-- HUD -->
+        <div id="hud">
+            <span id="health">HP: 100</span>
+            <span id="score">Score: 0</span>
+        </div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>

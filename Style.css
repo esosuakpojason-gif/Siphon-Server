@@ -1,0 +1,105 @@
+﻿body {
+    margin: 0;
+    background: black;
+    overflow: hidden;
+    font-family: Arial, sans-serif;
+    color: white;
+}
+
+/* Hidden for menu switching */
+.hidden {
+    display: none;
+}
+
+/* MENU */
+#menu {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.9);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    z-index: 10;
+}
+
+    #menu h1 {
+        text-align: center;
+        font-size: 60px;
+        color: #ff1a1a;
+        letter-spacing: 4px;
+    }
+
+    #menu button {
+        padding: 20px 60px;
+        font-size: 26px;
+        cursor: pointer;
+        background: #111;
+        color: #ff1a1a;
+        border: 2px solid #ff1a1a;
+    }
+
+/* GAME AREA */
+#gameArea {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+}
+
+#camera {
+    position: absolute;
+    width: 4096px;
+    height: 4096px;
+    left: 0;
+    top: 0;
+    transform-origin: center;
+}
+
+#arena {
+    position: absolute;
+    width: 4096px;
+    height: 4096px;
+}
+
+/* PLAYER */
+.playerShip {
+    position: absolute;
+    width: 160px;
+    transform: translate(-50%, -50%);
+}
+
+/* OTHER PLAYERS */
+.enemyPlayer {
+    position: absolute;
+    width: 140px;
+    transform: translate(-50%, -50%);
+}
+
+/* ENEMIES */
+.enemyDrone {
+    position: absolute;
+    width: 160px;
+    transform: translate(-50%, -50%);
+}
+
+/* BULLETS */
+.bulletObj {
+    position: absolute;
+    width: 35px;
+    transform: translate(-50%, -50%);
+}
+
+/* HUD */
+#hud {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    font-size: 26px;
+    z-index: 20;
+}
+
+    #hud span {
+        display: block;
+        margin-bottom: 8px;
+    }
